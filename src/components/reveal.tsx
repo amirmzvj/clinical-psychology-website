@@ -18,8 +18,8 @@ export default function Reveal({ children, className, delay = 0, as = "div" }: R
     const node = ref.current;
     if (!node) return;
     if (typeof IntersectionObserver === "undefined") {
-      setVisible(true);
-      return;
+      const raf = requestAnimationFrame(() => setVisible(true));
+      return () => cancelAnimationFrame(raf);
     }
     const observer = new IntersectionObserver(
       (entries) => {
