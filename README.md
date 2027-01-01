@@ -135,3 +135,7 @@ The site is deployed on **Vercel** and available at [https://psych-zv.vercel.app
 ---
 
 *This website is a client project for a child and adolescent psychology practice in Tabriz, Iran. The screening questionnaires are educational screening tools and do not replace a clinical diagnosis.*
+
+## License
+
+MIT — see [LICENSE](LICENSE).
